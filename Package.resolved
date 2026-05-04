@@ -1,0 +1,15 @@
+{
+  "originHash" : "91605dd23a6df2bbe2f11e1f727dc401200af6cfe4fad85deaab4fb294842021",
+  "pins" : [
+    {
+      "identity" : "realm-core",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/realm/realm-core.git",
+      "state" : {
+        "revision" : "4cc46f8607516226e5465062fdacd088fbd94552",
+        "version" : "20.1.4"
+      }
+    }
+  ],
+  "version" : 3
+}
